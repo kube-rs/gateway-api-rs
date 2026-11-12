@@ -10,7 +10,9 @@
     clippy::too_many_lines,
 )]
 
-//! Rust bindings for the Kubernetes Gateway API.
+//! Rust bindings for Kubernetes Gateway API [v1.7.0][gwv].
+//!
+//! [gwv]: https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0
 //!
 //! # Features
 //!
