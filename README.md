@@ -6,12 +6,12 @@
 
 [Kubernetes] [Gateway API] support for [Rust].
 
-> **Note**: Currently supports [Gateway API version v1.7.0][gwv]
+> **Note**: Currently supports Gateway API version [v1.7.0][gwv]
 
-[gwv]:https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0
-[Rust]:https://rust-lang.org
-[Kubernetes]:https://kubernetes.io/
-[Gateway API]:https://gateway-api.sigs.k8s.io/
+[gwv]: https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0
+[Rust]: https://rust-lang.org
+[Kubernetes]: https://kubernetes.io/
+[Gateway API]: https://gateway-api.sigs.k8s.io/
 
 ## Usage
 
@@ -29,9 +29,9 @@ for route in routes.list(&ListParams::default()).await? {
 }
 ```
 
-[kube-rs]:https://github.com/kube-rs/kube
-[Client]:https://docs.rs/kube/latest/kube/struct.Client.html
-[Gateway API resources]:https://gateway-api.sigs.k8s.io/api-types/gateway/
+[kube-rs]: https://github.com/kube-rs/kube
+[Client]: https://docs.rs/kube/latest/kube/struct.Client.html
+[Gateway API resources]: https://gateway-api.sigs.k8s.io/api-types/gateway/
 
 ### API versions
 
@@ -61,7 +61,7 @@ use gateway_api::experimental::httproutes::HttpRoute;
 
 > **Warning**: Experimental APIs may change or be removed without notice.
 
-[experimental channel]:https://gateway-api.sigs.k8s.io/docs/concepts/versioning/#release-channels
+[experimental channel]: https://gateway-api.sigs.k8s.io/docs/concepts/versioning/#release-channels
 
 ## Development
 
@@ -73,8 +73,8 @@ Contributions are welcome! For larger changes, please open an issue first.
 Check the [project board][board] for unassigned tasks, and use the
 [discussions board][forum] for questions.
 
-[board]:https://github.com/orgs/kube-rs/projects/3
-[forum]:https://github.com/kube-rs/gateway-api-rs/discussions
+[board]: https://github.com/orgs/kube-rs/projects/3
+[forum]: https://github.com/kube-rs/gateway-api-rs/discussions
 
 ## License
 
