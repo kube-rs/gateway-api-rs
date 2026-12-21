@@ -2303,6 +2303,7 @@ pub enum HttpRouteRulesFiltersUrlRewritePathType {
 /// 	headers:
 /// 	- name: "version"
 /// 	  value "v1"
+///
 /// ```
 #[derive(Serialize, Deserialize, Clone, Debug, JsonSchema, Default, PartialEq)]
 pub struct HttpRouteRulesMatches {
@@ -2389,6 +2390,7 @@ pub enum HttpRouteRulesMatchesHeadersType {
 /// 	headers:
 /// 	- name: "version"
 /// 	  value "v1"
+///
 /// ```
 #[derive(Serialize, Deserialize, Clone, Debug, JsonSchema, PartialEq)]
 pub enum HttpRouteRulesMatchesMethod {
